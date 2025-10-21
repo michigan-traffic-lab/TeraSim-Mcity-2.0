@@ -25,7 +25,7 @@ Start the autoware planning simulator. Use _2D Pose Estimate_ to initialize the 
 
 ```bash
 # Terminal 2
-ros2 launch autoware_launch planning_simulator.launch.xml map_path:=$HOME/autoware/map vehicle_model:=sample_vehicle sensor_model:=sample_sensor_kit lanelet2_map_file:=lanelet2_mcity_v43.osm
+ros2 launch autoware_launch planning_simulator.launch.xml map_path:=$HOME/autoware/map vehicle_model:=sample_vehicle sensor_model:=sample_sensor_kit lanelet2_map_file:=lanelet2_mcity.osm
 ```
 
 Run the TeraSim script (construction zone is currently not supported in Autoware):
