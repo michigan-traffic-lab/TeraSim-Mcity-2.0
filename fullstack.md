@@ -75,7 +75,7 @@ Start the Autoware real-car software stack. You should see the state of CARLA’
 
 ```bash
 # Terminal 7
-ros2 launch autoware_launch autoware.launch.xml map_path:=$HOME/autoware/map vehicle_model:=sample_vehicle sensor_model:=sample_sensor_kit lanelet2_map_file:=lanelet2_mcity_v43.osm
+ros2 launch autoware_launch autoware.launch.xml map_path:=$HOME/autoware/map vehicle_model:=sample_vehicle sensor_model:=sample_sensor_kit lanelet2_map_file:=lanelet2_mcity.osm
 ```
 
 Run the preview controller, which receives planning inputs and generates control commands including steering, throttle, and brake to drive the vehicle in CARLA.
