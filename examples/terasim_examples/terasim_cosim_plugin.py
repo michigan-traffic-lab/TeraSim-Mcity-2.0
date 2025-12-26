@@ -302,9 +302,13 @@ class TeraSimCoSimPlugin:
     def sync_terasim_tls_to_cosim(self):
         sumo_tls = self.get_all_tls_info()
 
-        nextTLS = traci.vehicle.getNextTLS("CAV")
-        if nextTLS:
-            tlsID, tlsIndex, distance, state = nextTLS[0]
+        # Check if CAV exists before querying
+        if "CAV" in self.simulator.get_vehID_list():
+            nextTLS = traci.vehicle.getNextTLS("CAV")
+            if nextTLS:
+                tlsID, tlsIndex, distance, state = nextTLS[0]
+            else:
+                state, distance = "", 0.0
         else:
             state, distance = "", 0.0
 
