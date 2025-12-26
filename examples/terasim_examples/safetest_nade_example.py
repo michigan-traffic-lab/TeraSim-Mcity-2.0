@@ -40,8 +40,10 @@ sim = Simulator(
     sumo_net_file_path=dir_path / "maps" / "mcity.net.xml",
     sumo_config_file_path=dir_path / "maps" / "mcity.sumocfg",
     num_tries=10,
-    gui_flag=True,
+    gui_flag=False,
     realtime_flag=True,
+    output_path=Path("./output"),  # 出力先ディレクトリ
+    sumo_output_file_types=["fcd_all", "collision", "tripinfo"],  # 出力タイプ
     additional_sumo_args=["--start", "--quit-on-end"],
 )
 
